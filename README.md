@@ -1,6 +1,6 @@
 # Laravel Order Workflow
 
-A small JSON API for ordering fictional products. It demonstrates three rules that matter when requests race or clients retry. Stock must stay available to only one buyer, orders must follow an explicit lifecycle, and retrying a successful command must preserve its original result without repeating its effects.
+A Laravel JSON API for creating, confirming, and cancelling orders for fictional products. It demonstrates stock reservation inside a transaction, explicit state transitions, and idempotent requests that replay the original result without repeating stock changes.
 
 ## Features
 
